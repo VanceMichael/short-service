@@ -1,6 +1,8 @@
 module github.com/vance/short-service
 
-go 1.25.0
+go 1.21
+
+toolchain go1.24.5
 
 require (
 	github.com/go-chi/chi/v5 v5.2.5
